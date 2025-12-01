@@ -1,0 +1,19 @@
+[theme]
+# Mengatur basis tema ke 'light' (terang)
+base = "light"
+
+# Warna Latar Belakang Utama (Main Area)
+backgroundColor = "#FFFFFF"
+
+# Warna Latar Belakang Sidebar (Menu Kiri)
+# Anda bisa ubah ke "#FFFFFF" jika ingin sidebar juga putih polos
+secondaryBackgroundColor = "#F0F2F6"
+
+# Warna Teks (Hitam/Abu-abu Tua agar kontras)
+textColor = "#262730"
+
+# Warna Aksen (Tombol, Slider, Garis Pilihan)
+primaryColor = "#0068c9"
+
+# Jenis Font
+font = "sans serif"
